@@ -45,7 +45,7 @@ GPS 좌표를 이용하여 원하는 지점에 자동으로 박격포 에임을 
 
 * 라즈베리파이에 모듈 및 센서 탑재
 * pan-tilt모터와 라즈베리파이 합체
-* BerryGPS-IMU 이용, pan-tilt의 GPS값 저장 성공
+* BerryGPS-IMU 이용, pan-tilt의 GPS값 parsing 성공
 * 어플 완성
 
 ***
