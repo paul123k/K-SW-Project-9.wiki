@@ -19,7 +19,7 @@ GPS 좌표를 이용하여 원하는 지점에 자동으로 박격포 에임을 
 ***
 ### 2nd Week (7/04 ~ 7/10)
 
-Break Week - New York Travel
+* Break Week - New York Travel
 
 ***
 ### 3rd Week (7/11 ~ 7/17)
