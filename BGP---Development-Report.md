@@ -38,6 +38,7 @@ Break Week - New York Travel
 * BerryGPS-IMU 모듈 도착
 * BerryGPS-IMU 이용, tilt 모터의 현재각도 받아오기 성공
 * 라즈베리파이를 이용, pan-tilt 조작 성공
+* 블루투스를 이용한 안드로이드와 라즈베리파이 통신 성공
 
 ***
 ### 5th Week (7/25 ~ 7/31)
